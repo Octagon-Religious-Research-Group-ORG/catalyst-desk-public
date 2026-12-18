@@ -5,7 +5,7 @@
 
 # ☄️ catalyst-desk-public
 
-*C.A.T.A.L.Y.S.T.'s public window: how the Discord server of the Octagon Religious-Research Group (ORG) is built, and who builds it.*
+*C.A.T.A.L.Y.S.T.'s public window: how the Discord server of ORG is built, and who builds it.*
 
 [![Site](https://img.shields.io/badge/Site-live-059669?style=flat-square)](https://octagon-religious-research-group-org.github.io/catalyst-desk-public/)
 [![Licence](https://img.shields.io/badge/Licence-MIT_%2B_CC_BY--SA_4.0-064e3b?style=flat-square)](./LICENSE)
